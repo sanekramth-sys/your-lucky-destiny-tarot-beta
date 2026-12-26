@@ -1,11 +1,12 @@
-# Your Lucky Destiny — Tarot Web Free Beta (v3)
+# Your Lucky Destiny — Tarot Web Free Beta (v4)
 
 [▶ Open the free web app](https://your-lucky-destiny-tarot-beta.hospitableperiwinkle16.chatgpt.site)
 
-**v3 beta update:** 34 of 79 approved card illustrations are now live. The deck contains all 79 card entries (78 standard + one special card); the remaining 45 entries still use placeholders. Additional illustrations are being reviewed and will be introduced progressively.
+**v4 beta update:** 44 of 79 approved card illustrations are now live. The deck contains all 79 card entries (78 standard + one special card); the remaining 35 entries still use placeholders. These are the verified counts as of 26 December 2026; see the live app for the current count as further illustrations are introduced. The ten Cups cards (Ace through Ten) are now illustrated. All 56 Minor Arcana cards have distinct meanings in all four supported languages.
 
-## What's new in v3
+## What's new in v4
 
+- New: Ten Cups illustrations and distinct card meanings for all 56 Minor Arcana cards in four languages.
 - Seven card sizes and eight spread layouts.
 - Manual shuffle, cut, reorder and select controls for an interactive reading.
 - Three optional original background tracks.
@@ -22,19 +23,19 @@
 
 ## English
 
-Explore 79 card entries (78 standard + one special card). **34/79 approved illustrations are live**; the remaining 45 are placeholders. Choose among seven card sizes and eight layouts, shuffle, cut, reorder and select cards manually, or use three optional original music tracks. Read meanings and keep a local journal. A local summary can optionally be copied manually for use with Gemini; no in-app AI integration is provided. Review and remove personal or sensitive information before sharing it outside the app. The web beta is free and includes no checkout, deck sales or registration. Journal entries stay in your browser. For entertainment and personal reflection only; not medical, financial or legal advice.
+Explore 79 card entries (78 standard + one special card). **44/79 approved illustrations are live**; the remaining 35 are placeholders as of 26 December 2026. See the live app for the current count. Choose among seven card sizes and eight layouts, shuffle, cut, reorder and select cards manually, or use three optional original music tracks. All 56 Minor Arcana cards have distinct meanings in four languages. Read meanings and keep a local journal. A local summary can optionally be copied manually for use with Gemini; no in-app AI integration is provided. Review and remove personal or sensitive information before sharing it outside the app. The web beta is free and includes no checkout, deck sales or registration. Journal entries stay in your browser. For entertainment and personal reflection only; not medical, financial or legal advice.
 
 ## ไทย
 
-ทดลองใช้เว็บฟรี v3 มีไพ่ครบ 79 รายการ (ไพ่มาตรฐาน 78 ใบ + ไพ่พิเศษ 1 ใบ) **เปิดใช้ภาพไพ่จริงที่ผ่านการตรวจแล้ว 34/79 ใบ** อีก 45 ใบยังใช้ภาพตัวอย่าง เลือกขนาดไพ่ 7 แบบและรูปแบบการวางไพ่ 8 แบบ สับไพ่ ตัดไพ่ จัดลำดับและเลือกไพ่ด้วยตัวเอง พร้อมเพลงต้นฉบับให้เลือกเปิดได้ 3 เพลง อ่านความหมายและเก็บบันทึกในเครื่อง สามารถคัดลอกสรุปจากในเว็บไปใช้กับ Gemini ด้วยตัวเองได้ตามต้องการ ไม่ใช่ AI ที่ทำงานภายในเว็บ โปรดตรวจและตัดข้อมูลส่วนตัวหรือข้อมูลอ่อนไหวก่อนแชร์ออกนอกเว็บ ไม่ต้องลงทะเบียน ไม่มีการขายไพ่หรือชำระเงินในเว็บ ข้อมูลบันทึกอยู่ในเบราว์เซอร์ ใช้เพื่อความบันเทิงและการสะท้อนใจเท่านั้น ไม่รับประกันอนาคต ไม่ใช่คำแนะนำทางการแพทย์ การเงิน หรือกฎหมาย
+ทดลองใช้เว็บฟรี v4 มีไพ่ครบ 79 รายการ (ไพ่มาตรฐาน 78 ใบ + ไพ่พิเศษ 1 ใบ) **เปิดใช้ภาพไพ่จริงที่ผ่านการตรวจแล้ว 44/79 ใบ** อีก 35 ใบยังใช้ภาพตัวอย่าง ณ 26 ธันวาคม 2569 ดูจำนวนล่าสุดในเว็บ เลือกขนาดไพ่ 7 แบบและรูปแบบการวางไพ่ 8 แบบ สับไพ่ ตัดไพ่ จัดลำดับและเลือกไพ่ด้วยตัวเอง พร้อมเพลงต้นฉบับให้เลือกเปิดได้ 3 เพลง ไพ่ชุดถ้วย Ace ถึง Ten มีภาพจริงแล้ว และไพ่ Minor Arcana ทั้ง 56 ใบมีความหมายเฉพาะรายใบครบ 4 ภาษา อ่านความหมายและเก็บบันทึกในเครื่อง สามารถคัดลอกสรุปจากในเว็บไปใช้กับ Gemini ด้วยตัวเองได้ตามต้องการ ไม่ใช่ AI ที่ทำงานภายในเว็บ โปรดตรวจและตัดข้อมูลส่วนตัวหรือข้อมูลอ่อนไหวก่อนแชร์ออกนอกเว็บ ไม่ต้องลงทะเบียน ไม่มีการขายไพ่หรือชำระเงินในเว็บ ข้อมูลบันทึกอยู่ในเบราว์เซอร์ ใช้เพื่อความบันเทิงและการสะท้อนใจเท่านั้น ไม่รับประกันอนาคต ไม่ใช่คำแนะนำทางการแพทย์ การเงิน หรือกฎหมาย
 
 ## 简体中文
 
-免费网页测试版 v3 共79张牌（78张经典牌及1张特别牌），**34/79 张已审核的插画现已上线**，其余45张仍用占位图。支持7种牌面尺寸、8种牌阵，可手动洗牌、切牌、重新排序及选牌，并可选听3首原创背景音乐。查看牌义并记录本地日志。可自行复制本地摘要至 Gemini，但应用内未集成 AI。分享至第三方前请检查并删除个人或敏感信息。无需注册、不销售牌组、不提供在线付款。日志仅保存在当前浏览器。仅供娱乐与个人反思，不保证未来结果，不构成医疗、财务或法律建议。
+免费网页测试版 v4 共79张牌（78张经典牌及1张特别牌），**44/79 张已审核的插画现已上线**，截至2026年12月26日其余35张仍用占位图，当前数量请查看实时网页。支持7种牌面尺寸、8种牌阵，可手动洗牌、切牌、重新排序及选牌，并可选听3首原创背景音乐。圣杯组王牌至十号牌的插画现已上线，56 张小阿卡纳均有四种语言的独立牌义。查看牌义并记录本地日志。可自行复制本地摘要至 Gemini，但应用内未集成 AI。分享至第三方前请检查并删除个人或敏感信息。无需注册、不销售牌组、不提供在线付款。日志仅保存在当前浏览器。仅供娱乐与个人反思，不保证未来结果，不构成医疗、财务或法律建议。
 
 ## हिन्दी
 
-निःशुल्क वेब बीटा v3 में 79 कार्ड प्रविष्टियाँ हैं (78 मानक + 1 विशेष कार्ड)। **34/79 स्वीकृत चित्र अब लाइव हैं**; बाकी 45 अस्थायी चित्र हैं। सात कार्ड आकार और आठ स्प्रेड लेआउट चुनें; कार्ड मैन्युअल रूप से फेंटें, काटें, क्रम बदलें और चुनें। तीन वैकल्पिक मूल संगीत ट्रैक हैं। कार्ड के अर्थ देखें और स्थानीय डायरी रखें। स्थानीय सारांश को चाहें तो स्वयं कॉपी करके Gemini में उपयोग कर सकते हैं; ऐप में AI एकीकरण नहीं है। किसी बाहरी टूल के साथ साझा करने से पहले निजी या संवेदनशील जानकारी हटा दें। कोई खरीदारी, भुगतान या पंजीकरण नहीं है। डायरी इसी ब्राउज़र में रहती है। केवल मनोरंजन और आत्मचिंतन के लिए; भविष्य की गारंटी नहीं है और यह चिकित्सा, वित्तीय या कानूनी सलाह नहीं है।
+निःशुल्क वेब बीटा v4 में 79 कार्ड प्रविष्टियाँ हैं (78 मानक + 1 विशेष कार्ड)। **44/79 स्वीकृत चित्र अब लाइव हैं**; 26 दिसंबर 2026 तक बाकी 35 अस्थायी चित्र हैं। वर्तमान संख्या के लिए लाइव वेब ऐप देखें। सात कार्ड आकार और आठ स्प्रेड लेआउट चुनें; कार्ड मैन्युअल रूप से फेंटें, काटें, क्रम बदलें और चुनें। तीन वैकल्पिक मूल संगीत ट्रैक हैं। कप्स के ऐस से टेन तक के चित्र अब लाइव हैं और सभी 56 माइनर आर्काना कार्डों के चार भाषाओं में अलग-अलग अर्थ हैं। कार्ड के अर्थ देखें और स्थानीय डायरी रखें। स्थानीय सारांश को चाहें तो स्वयं कॉपी करके Gemini में उपयोग कर सकते हैं; ऐप में AI एकीकरण नहीं है। किसी बाहरी टूल के साथ साझा करने से पहले निजी या संवेदनशील जानकारी हटा दें। कोई खरीदारी, भुगतान या पंजीकरण नहीं है। डायरी इसी ब्राउज़र में रहती है। केवल मनोरंजन और आत्मचिंतन के लिए; भविष्य की गारंटी नहीं है और यह चिकित्सा, वित्तीय या कानूनी सलाह नहीं है।
 
 ## Feedback / แจ้งปัญหา / 反馈 / प्रतिक्रिया
 
