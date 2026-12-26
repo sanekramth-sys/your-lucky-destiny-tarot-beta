@@ -1,5 +1,22 @@
 # Public release notes
 
+## Tarot Web Free Beta v6
+
+**Try the live beta:** https://your-lucky-destiny-tarot-beta.hospitableperiwinkle16.chatgpt.site
+
+- New navy-and-gold promotional-style opening screen featuring three actual card illustrations.
+- Optional light and dark themes.
+- Horizontally scrolling 79-card fan and alternate grid view, with selections retained when switching views.
+- Gentle card-reveal animations.
+- Seven card sizes and eight spread patterns remain available.
+- 44/79 approved card illustrations live (35 placeholders at release). See the live app for the current count.
+- Four interface languages, distinct meanings for all 56 Minor Arcana, original optional music and local summary remain available.
+- Free to use, no registration or checkout. For entertainment and personal reflection only. The optional external Gemini workflow remains manual; no in-app AI integration. Keep sensitive information private.
+
+[User guides and feedback](README.md)
+
+---
+
 ## Tarot Web Free Beta v4 — 26 December 2026
 
 **Try the live beta:** https://your-lucky-destiny-tarot-beta.hospitableperiwinkle16.chatgpt.site
