@@ -1,6 +1,17 @@
-# Your Lucky Destiny — Tarot Web Free Beta
+# Your Lucky Destiny — Tarot Web Free Beta (v3)
 
 [▶ Open the free web app](https://your-lucky-destiny-tarot-beta.hospitableperiwinkle16.chatgpt.site)
+
+**v3 beta update:** 34 of 79 approved card illustrations are now live. The deck contains all 79 card entries (78 standard + one special card); the remaining 45 entries still use placeholders. Additional illustrations are being reviewed and will be introduced progressively.
+
+## What's new in v3
+
+- Seven card sizes and eight spread layouts.
+- Manual shuffle, cut, reorder and select controls for an interactive reading.
+- Three optional original background tracks.
+- A local reading summary with optional manual copy for use in Gemini. This is not an in-app AI integration; review and remove sensitive details before sharing a summary with any third-party tool.
+- Four interface languages: Thai, English, Simplified Chinese and Hindi.
+- No checkout, deck sale or account registration. For entertainment and personal reflection only; no guarantees of outcomes.
 
 ## User guides / คู่มือ / 使用指南 / उपयोगकर्ता मार्गदर्शिका
 
@@ -11,26 +22,27 @@
 
 ## English
 
-Explore 79 card entries (78 standard + one special card), draw one or three unique cards within each draw, browse meanings, and keep a local journal. Choose from three free web themes: Emerald Gold, Midnight Celestial and Ivory Dawn. The app is a free beta: **0/79 final illustrations**, geometric placeholders only. No deck sales, checkout or account registration. Journal entries stay in your browser; avoid personal or sensitive information. For entertainment and personal reflection only; no guarantees or medical, financial or legal advice.
+Explore 79 card entries (78 standard + one special card). **34/79 approved illustrations are live**; the remaining 45 are placeholders. Choose among seven card sizes and eight layouts, shuffle, cut, reorder and select cards manually, or use three optional original music tracks. Read meanings and keep a local journal. A local summary can optionally be copied manually for use with Gemini; no in-app AI integration is provided. Review and remove personal or sensitive information before sharing it outside the app. The web beta is free and includes no checkout, deck sales or registration. Journal entries stay in your browser. For entertainment and personal reflection only; not medical, financial or legal advice.
 
 ## ไทย
 
-ทดลองใช้เว็บฟรี 79 รายการ (ไพ่มาตรฐาน 78 ใบ + ไพ่พิเศษ 1 ใบ) เปิด 1 หรือ 3 ใบไม่ซ้ำกันในแต่ละรอบ ค้นหาความหมายและจดบันทึกในเครื่อง เลือกได้ 3 ธีมฟรี ภาพจริง **0/79 ใบ** ขณะนี้เป็นภาพตัวอย่างเท่านั้น ยังไม่มีการขายหรือชำระเงินและไม่ต้องลงทะเบียน ข้อมูลบันทึกอยู่ในเบราว์เซอร์ โปรดไม่กรอกข้อมูลส่วนบุคคลหรือข้อมูลอ่อนไหว ใช้เพื่อความบันเทิงและการสะท้อนใจเท่านั้น ไม่รับประกันอนาคต ไม่ใช่คำแนะนำทางการแพทย์ การเงิน หรือกฎหมาย
+ทดลองใช้เว็บฟรี v3 มีไพ่ครบ 79 รายการ (ไพ่มาตรฐาน 78 ใบ + ไพ่พิเศษ 1 ใบ) **เปิดใช้ภาพไพ่จริงที่ผ่านการตรวจแล้ว 34/79 ใบ** อีก 45 ใบยังใช้ภาพตัวอย่าง เลือกขนาดไพ่ 7 แบบและรูปแบบการวางไพ่ 8 แบบ สับไพ่ ตัดไพ่ จัดลำดับและเลือกไพ่ด้วยตัวเอง พร้อมเพลงต้นฉบับให้เลือกเปิดได้ 3 เพลง อ่านความหมายและเก็บบันทึกในเครื่อง สามารถคัดลอกสรุปจากในเว็บไปใช้กับ Gemini ด้วยตัวเองได้ตามต้องการ ไม่ใช่ AI ที่ทำงานภายในเว็บ โปรดตรวจและตัดข้อมูลส่วนตัวหรือข้อมูลอ่อนไหวก่อนแชร์ออกนอกเว็บ ไม่ต้องลงทะเบียน ไม่มีการขายไพ่หรือชำระเงินในเว็บ ข้อมูลบันทึกอยู่ในเบราว์เซอร์ ใช้เพื่อความบันเทิงและการสะท้อนใจเท่านั้น ไม่รับประกันอนาคต ไม่ใช่คำแนะนำทางการแพทย์ การเงิน หรือกฎหมาย
 
 ## 简体中文
 
-免费体验网页测试版：共79张牌（78张经典牌及1张特别牌），可抽1张或3张，同一次抽牌不重复，并可查看牌义及保存本地日志。提供3种免费主题。正式插画 **0/79 张**，目前仅显示几何占位图。不销售牌组，不提供在线付款，无需注册。日志仅保存在当前浏览器，请勿填写个人或敏感信息。仅供娱乐与个人反思，不保证未来结果，不构成医疗、财务或法律建议。
+免费网页测试版 v3 共79张牌（78张经典牌及1张特别牌），**34/79 张已审核的插画现已上线**，其余45张仍用占位图。支持7种牌面尺寸、8种牌阵，可手动洗牌、切牌、重新排序及选牌，并可选听3首原创背景音乐。查看牌义并记录本地日志。可自行复制本地摘要至 Gemini，但应用内未集成 AI。分享至第三方前请检查并删除个人或敏感信息。无需注册、不销售牌组、不提供在线付款。日志仅保存在当前浏览器。仅供娱乐与个人反思，不保证未来结果，不构成医疗、财务或法律建议。
 
 ## हिन्दी
 
-निःशुल्क वेब बीटा में 79 कार्ड प्रविष्टियाँ (78 मानक + 1 विशेष कार्ड) और 3 निःशुल्क थीम हैं। एक या तीन कार्ड चुनें; एक ही बार में कार्ड दोहराए नहीं जाते। कार्ड के अर्थ देखें और स्थानीय डायरी रखें। अंतिम चित्र **0/79** हैं; अभी केवल अस्थायी चित्र उपलब्ध हैं। कोई खरीदारी, चेकआउट या पंजीकरण नहीं है। डायरी इसी ब्राउज़र में रहती है; निजी या संवेदनशील जानकारी न लिखें। केवल मनोरंजन और आत्मचिंतन के लिए; भविष्य की गारंटी नहीं है और यह चिकित्सा, वित्तीय या कानूनी सलाह नहीं है।
+निःशुल्क वेब बीटा v3 में 79 कार्ड प्रविष्टियाँ हैं (78 मानक + 1 विशेष कार्ड)। **34/79 स्वीकृत चित्र अब लाइव हैं**; बाकी 45 अस्थायी चित्र हैं। सात कार्ड आकार और आठ स्प्रेड लेआउट चुनें; कार्ड मैन्युअल रूप से फेंटें, काटें, क्रम बदलें और चुनें। तीन वैकल्पिक मूल संगीत ट्रैक हैं। कार्ड के अर्थ देखें और स्थानीय डायरी रखें। स्थानीय सारांश को चाहें तो स्वयं कॉपी करके Gemini में उपयोग कर सकते हैं; ऐप में AI एकीकरण नहीं है। किसी बाहरी टूल के साथ साझा करने से पहले निजी या संवेदनशील जानकारी हटा दें। कोई खरीदारी, भुगतान या पंजीकरण नहीं है। डायरी इसी ब्राउज़र में रहती है। केवल मनोरंजन और आत्मचिंतन के लिए; भविष्य की गारंटी नहीं है और यह चिकित्सा, वित्तीय या कानूनी सलाह नहीं है।
 
 ## Feedback / แจ้งปัญหา / 反馈 / प्रतिक्रिया
 
 - [GitHub Issues](https://github.com/sanekramth-sys/your-lucky-destiny-tarot-beta/issues) — Report usability, language or display issues. Include device/browser and reproducible steps only.
 - [Your Lucky Destiny — official Facebook page](https://www.facebook.com/yourluckydestiny/)
+- [Public release notes](CHANGELOG.md)
 
-Both are public feedback channels. **Do not share personal information, private journal entries, payment details or sensitive screenshots.**  
+Both feedback channels are public. **Do not share personal information, private journal entries, payment details or sensitive screenshots.**  
 ช่องทางสาธารณะ โปรดไม่เผยแพร่ข้อมูลส่วนตัว | 公开渠道，请勿发布个人或敏感信息 | सार्वजनिक चैनल हैं; निजी जानकारी साझा न करें।
 
 ## Scope and rights
