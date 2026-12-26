@@ -1,5 +1,19 @@
 # Public release notes
 
+## Tarot Web Free Beta v4 — 26 December 2026
+
+**Try the live beta:** https://your-lucky-destiny-tarot-beta.hospitableperiwinkle16.chatgpt.site
+
+- 44/79 approved card illustrations live (35 placeholders at release). This is a snapshot at release; see the live app for the current count.
+- Ten new Cups card illustrations, Ace through Ten.
+- All 56 Minor Arcana cards have distinct card meanings in Thai, English, Simplified Chinese and Hindi.
+- v3 reading controls, layouts, card sizes, optional original music and local summary remain available.
+- Free, no registration or checkout. Entertainment and self-reflection only. No integrated AI; external Gemini use remains optional and manual. Keep sensitive details private.
+
+[User guides and feedback](README.md)
+
+---
+
 ## Tarot Web Free Beta v3
 
 **Try the live beta:** https://your-lucky-destiny-tarot-beta.hospitableperiwinkle16.chatgpt.site
