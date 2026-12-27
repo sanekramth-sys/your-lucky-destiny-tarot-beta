@@ -1,5 +1,14 @@
 # Your Lucky Destiny — Tarot Web Free Beta (v7)
 
+## Portfolio demo — Obsidian Gold V4 (27 December 2026)
+
+[Try Your Lucky Destiny V4 (public beta)](https://yld-obsidian-gold-v4-test.hospitableperiwinkle16.chatgpt.site) · [User guide / คู่มือ (TH / EN / 中文 / हिन्दी)](docs/Obsidian_Gold_V4_User_Guide.md)
+
+Combined artwork/music shop and interactive free reflective Tarot. Manual or random draws, shuffle/reorder, a 79-entry deck with 71 approved illustrations, multiple spreads, optional short music previews, and clear artwork details. 11/11 storefront logic tests passed; actual mobile visual QA remains open. This is entertainment/self-reflection, not a guaranteed prediction. The separate earlier Tarot Web Free Beta remains unchanged.
+
+[Send usability feedback](https://github.com/sanekramth-sys/your-lucky-destiny-tarot-beta/issues) or [Facebook](https://www.facebook.com/yourluckydestiny/) — please omit personal readings and other private information. No private master art, full-track music or commercial source is published in this repo.
+
+
 [▶ Open the free web app](https://your-lucky-destiny-tarot-beta.hospitableperiwinkle16.chatgpt.site/?version=7)
 
 **v7 beta update:** 44 of 79 approved card illustrations are now live. The deck contains all 79 card entries (78 standard + one special card); the remaining 35 entries still use placeholders. These are the verified counts as of 26 December 2026; see the live app for the current count as further illustrations are introduced. The ten Cups cards (Ace through Ten) are illustrated. All 56 Minor Arcana cards have distinct meanings in all four supported languages.
